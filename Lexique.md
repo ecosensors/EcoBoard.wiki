@@ -1,9 +1,9 @@
 # SD
-? | Description
+What | Description
 --- | ---
 carddetect | used as the MicroSD card CD (card detect) pin. If you want to detect when a card is inserted/removed, configure this pin as an input with a pullup. When the pin reads low (0V) then there is no card inserted. When the pin reads high, then a card is in place. It will not tell you if the card is valid, its just a mechanical switch
 chipselect | used as the MicroSD card CS (chip select) pin
 # BME280
- ? | Description 
+ What | Description 
 ---| ---
 seaLevelPressure| However, you can only really do a good accurate job of calculating altitude if you know the hPa pressure at sea level for your location and day! The sensor is quite precise but if you do not have the data updated for the current day then it can be difficult to get more accurate than 10 meters. Pass in the current sea level pressure in hPa - so the value will be somewhere around ~1000. You can also test with the generic 1013.25 value.
