@@ -1,8 +1,8 @@
 # SD
 What | Description
 --- | ---
-carddetect | used as the MicroSD card CD (card detect) pin. If you want to detect when a card is inserted/removed, configure this pin as an input with a pullup. When the pin reads low (0V) then there is no card inserted. When the pin reads high, then a card is in place. It will not tell you if the card is valid, its just a mechanical switch
-chipselect | used as the MicroSD card CS (chip select) pin
+carddetect | #7 Used as the MicroSD card CD (card detect) pin. If you want to detect when a card is inserted/removed, configure this pin as an input with a pullup. When the pin reads low (0V) then there is no card inserted. When the pin reads high, then a card is in place. It will not tell you if the card is valid, its just a mechanical switch
+chipselect | #4 Used as the MicroSD card CS (chip select) pin
 # BME280
  What | Description 
 ---| ---
